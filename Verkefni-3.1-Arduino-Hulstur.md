@@ -1,0 +1,6 @@
+# Verkefni 3.1 Arduino hulstur
+* Þetta er hulstur sem fer utan um Arduino uno, Hulstrið er hannað að lokið rennir in í hulstrið
+* Það voru ekki mikið af vantarmálum nema smá breyting á mælingunum
+* 
+* Það var notað Tinkercad til þess að gera hulstrið, ég gerði 2 kassa eitt fyrir hulstrið og eitt fyrir lokið
+*
