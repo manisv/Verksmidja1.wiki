@@ -4,3 +4,4 @@
 * 
 * Það var notað Tinkercad til þess að gera hulstrið, ég gerði 2 kassa eitt fyrir hulstrið og eitt fyrir lokið
 * [3D Tinekercad]( https://www.tinkercad.com/things/9DMjkL6ecSY )
+* [Download STL](https://github.com/manisv/Verksmidja1/blob/master/Arduino%20Box.stl)
