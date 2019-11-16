@@ -1,4 +1,6 @@
 #Verkefni 3.2 Geymslu Box
-* Tilgangurinn af boxinu er að geyma breadboard með hlutum sem þú varst að nota en náðir ekki að klára
-* Ég notaði extention-ið tabbed box maker
+* Tilgangurinn af boxinu er að geyma breadboardið með verkefni sem þú náðir ekki að klára
+* Ég notaði extention-ið tabbed box maker og path til þess að festa línunar saman
+
+
 * [Download PDF](https://github.com/manisv/Verksmidja1/blob/master/verkefni%203.2.pdf)
