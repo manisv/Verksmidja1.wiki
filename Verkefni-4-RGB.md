@@ -1,1 +1,1 @@
-[Verkefni 5 Video](https://drive.google.com/file/d/1AM0iPToEl-ALxClTp9424ZL78ctKMyMk/view)
+* [Verkefni 5 Video](https://drive.google.com/file/d/1AM0iPToEl-ALxClTp9424ZL78ctKMyMk/view)
