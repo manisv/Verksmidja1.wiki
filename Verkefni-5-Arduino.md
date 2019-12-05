@@ -17,7 +17,7 @@
 * 5.5
   1. 
   2.    pulsein() býður eftir t.d. HIGH straum, svo það býður eftir að straumurinn verður LOW, svo HIGH, telur hve lengi það er HIGH, svo verður LOW aftur, ef að það verður ekki LOW aftur fyrir timeoutið þá skilar það inn 0, timeout er þá hve lengi það bíður fyrir LOW aftur áður en það annaðhvort skilar inn 0 eða skilar inn venjulega inputinu`*.
-* "Video"
+
 
 * 5.6
   1. Rafþéttirnir jafna spennuna við upphafs hreyfingu á servo motor það þarf að passa sig að tengja hann annars getur rafþéttirinn eyðilagst.
