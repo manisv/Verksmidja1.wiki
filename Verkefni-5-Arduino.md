@@ -2,7 +2,7 @@
    1. Það mun láta ljósið loga endalaust skiptir ekki máli ef þú ýttir á takan.
    2. Svo að straumurinn getur farið einhvert og tenginguinn virki.
    3. "Kóði"
-* [Video](https://drive.google.com/open?id=1E-yJ57pRWjJM9RDef-oLc45BpdfDIqZI)
+   * [Video](https://drive.google.com/open?id=1E-yJ57pRWjJM9RDef-oLc45BpdfDIqZI)
 * 5.2
   1. Það breyttir frá Analog intak í digital intak og sendir stöðugt í gegn og þú getur breytt styrknum á því.
   2. ADC tekur ákveðin straum breyttir honum í eitthvað gildi 10 bita ADC getur fundið 1024 einstök gildi.
