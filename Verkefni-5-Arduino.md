@@ -15,7 +15,6 @@
   1. AnalogWrite er 8-bit, svo það getur bara fengið hluti frá 0-255
 
 * 5.5
-  1. 
   2.    pulsein() býður eftir t.d. HIGH straum, svo það býður eftir að straumurinn verður LOW, svo HIGH, telur hve lengi það er HIGH, svo verður LOW aftur, ef að það verður ekki LOW aftur fyrir timeoutið þá skilar það inn 0, timeout er þá hve lengi það bíður fyrir LOW aftur áður en það annaðhvort skilar inn 0 eða skilar inn venjulega inputinu`*.
 
 
